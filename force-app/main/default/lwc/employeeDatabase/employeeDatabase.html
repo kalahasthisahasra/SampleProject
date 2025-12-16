@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title="employee Database">
+        <div style="padding: 20px;">
+           <table class="slds-table slds-table_bordered">
+               <thead>
+                <tr>
+                    <th>Employee Number</th>
+                    <th>Employee Name</th>
+                    <th>Employee Designation</th>
+                    
+                </tr>
+
+               </thead>
+    
+               <tbody>
+                   <template for:each={empDataList} for:item="emp">
+                       <tr key={emp.empNum}>
+                           <td>{emp.empNum}</td>
+                           <td>{emp.empName}</td>
+                           <td>{emp.empDesg}</td>
+                       </tr>
+                   </template>
+               </tbody>
+           </table>
+        </div>
+    </lightning-card>
+</template>

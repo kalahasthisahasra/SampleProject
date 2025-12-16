@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="New Contact" icon-name="standard:contact">
+        <div style="padding: 10px;">
+            <lightning-input label="First Name" type="text" lwc:ref="FN"></lightning-input>
+            <lightning-input label="Last Name" type="text" lwc:ref="LN"></lightning-input>
+            <lightning-input label="Email" type="email" lwc:ref="EM"></lightning-input>
+        </div>
+        <div slot="footer" lwc:if={contactFound}>
+            Record created for Contact : {conObj.FirstName} {conObj.LastName}
+        </div>
+        <div slot="actions">
+            <lightning-button label="Load Contact" variant="brand" onclick={handleLoad}></lightning-button>
+        </div>
+            
+            
+    </lightning-card>
+</template>

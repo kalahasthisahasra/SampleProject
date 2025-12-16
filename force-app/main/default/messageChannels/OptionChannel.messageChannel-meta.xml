@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel>
+    <isExposed>true</isExposed>
+    <masterLabel>OptionChannel</masterLabel>
+    <lightningMessageFields>
+        <fieldName>opt</fieldName>
+    </lightningMessageFields>
+</LightningMessageChannel>

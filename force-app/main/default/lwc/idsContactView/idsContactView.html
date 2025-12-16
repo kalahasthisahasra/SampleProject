@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Contact" icon-name="standard:contact">
+        <div slot="actions">
+            <lightning-input label="Contact ID" lwc:ref="CI"></lightning-input>
+            <lightning-button label="Display" onclick={show}></lightning-button>
+    
+        </div>
+        <div style="padding:20px;">
+            <lightning-record-view-form object-api-name="Contact" record-id={sfid}>
+                <lightning-output-field field-name="Id"></lightning-output-field>
+                <lightning-output-field field-name="FirstName"></lightning-output-field>
+                <lightning-output-field field-name="LastName"></lightning-output-field>
+                <lightning-output-field field-name="Email"></lightning-output-field>
+            </lightning-record-view-form>
+        </div>
+    </lightning-card>
+</template>

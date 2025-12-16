@@ -1,0 +1,12 @@
+<template>
+    <div style="padding: 20px;border:10px solid blue">
+        <lightning-button-group>
+            <lightning-button label="Load Child Comp" onclick={show}></lightning-button>
+            <lightning-button label="Remove Child Comp" onclick={remove}></lightning-button>
+        
+        </lightning-button-group>
+        <br/>
+        <br/>
+        <c-lwc-child-comp lwc:if={childCompStatus}></c-lwc-child-comp>
+    </div>
+</template>

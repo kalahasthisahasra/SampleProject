@@ -1,0 +1,26 @@
+<template>
+    <div class="navstyle" style="height:70vh">
+        <p>Options</p>
+        <div lwc:if={Large}>
+            <lightning-vertical-navigation selected-item="home">
+            <lightning-vertical-navigation-section lable="Options">
+                <lightning-vertical-navigation-item-icon label="Home" name="home" icon-name="utility:activity" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+                <lightning-vertical-navigation-item-icon label="Ratings" name="ratings" icon-name="utility:anchor" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+                <lightning-vertical-navigation-item-icon label="Employees" name="employees" icon-name="utility:customer" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+                <lightning-vertical-navigation-item-icon label="Grievence" name="grievence" icon-name="utility:emoji_very_bad" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+            </lightning-vertical-navigation-section>
+        </lightning-vertical-navigation>
+        </div>
+        <div lwc:if={SmallOrMedium}>
+            <lightning-vertical-navigation selected-item="home">
+            <lightning-vertical-navigation-section lable="Options">
+                <lightning-vertical-navigation-item-icon name="home" icon-name="utility:activity" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+                <lightning-vertical-navigation-item-icon name="ratings" icon-name="utility:anchor" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+                <lightning-vertical-navigation-item-icon name="employees" icon-name="utility:customer" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+                <lightning-vertical-navigation-item-icon name="grievence" icon-name="utility:emoji_very_bad" onclick={sendOptName}></lightning-vertical-navigation-item-icon>
+            </lightning-vertical-navigation-section>
+        </lightning-vertical-navigation>
+        </div>
+        
+    </div>
+</template>

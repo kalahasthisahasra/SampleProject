@@ -1,0 +1,19 @@
+<template>
+    <lightning-layout multiple-rows="true">
+        <template for:each={ratingsList} for:item="rating">
+            <lightning-layout-item key={rating.Id} size="4" large-device-size="4" medium-device-size="6" small-device-size="12">
+                <div style="padding:5px;background-color:rgb(193, 81, 254)">
+                    <lightning-card title={rating.Name}>
+                        <div style="padding: 10px;background-color:rgb(248, 248, 168)">
+                            {rating.Description__c}
+                        </div>
+                        <div slot="footer">
+                            Bonus is : {rating.Bonus__c}
+                        </div>
+                    </lightning-card>
+                </div>
+            </lightning-layout-item>
+
+        </template>
+    </lightning-layout>
+</template>

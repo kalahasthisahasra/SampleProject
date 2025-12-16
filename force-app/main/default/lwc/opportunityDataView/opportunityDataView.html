@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title="Opportunity Records" icon-name="standard:opportunity">
+        <div slot="actions">
+            <lightning-button label="Show" onclick={show}></lightning-button>
+        </div>
+
+        <div style="padding: 10px; overflow-x: scroll;">
+            
+            <template if:true={spinnerStatus}>
+                <lightning-spinner size="large" variant="brand"></lightning-spinner>
+            </template>
+
+            <table class="slds-table slds-table_bordered">
+                <tbody>
+                    <template for:each={oppList} for:item="opp">
+                        <tr key={opp.Id}>
+                            <td>{opp.Name}</td>
+                            <td>{opp.StageName}</td>
+                            <td>{opp.Amount}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+
+        </div>
+    </lightning-card>
+</template>

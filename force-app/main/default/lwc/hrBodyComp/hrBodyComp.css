@@ -1,0 +1,12 @@
+.bodystyle {
+    background: #f5edf7;         
+    padding: 15px;                
+    border: 1px solid #001f58;   
+    overflow: scroll;   
+}
+
+p{
+    color: #ff4e03;
+    font-size: 20px;
+    font-weight: bold;
+}

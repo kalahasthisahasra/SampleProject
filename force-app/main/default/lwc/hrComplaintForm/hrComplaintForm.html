@@ -1,0 +1,28 @@
+<template>
+    <div>
+
+        <div class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+
+                <div style="text-align: right;"> 
+                        <lightning-button-icon icon-name="utility:close" size="large" variant="bare-inverse" onclick={close}></lightning-button-icon>
+                </div>
+                
+                    <div class="slds-modal__header">
+                        Employee Complaint Form
+                    </div>
+                    <div class="slds-modal__content" style="padding: 20px;">
+                        <lightning-input label="Employee Name" required="true" message-when-value-missing="Enter Employee Name" onchange={validateForm} lwc:ref="T1" pattern="[A-Za-Z]"></lightning-input>
+                        <lightning-textarea label="Complaint" required="true" message-when-value-missing="Please enter complaint details" onchange={validateForm} lwc:ref="T2">
+                        </lightning-textarea>
+                    </div>
+                    <div class="slds-modal__footer">
+                        <lightning-button label="SUBMIT" variant="brand" disabled="true" lwc:ref="B1" onclick={submitForm}></lightning-button>
+                    </div>
+                    
+            </div>
+
+        </div>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </div> 
+</template>

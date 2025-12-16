@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Standard Event Demo on Lightning Components">
+        <div class="container" style="padding: 20px;background-color:bisque;">
+
+            <!-- CLICK EVENT on lightning-button -->
+            <lightning-button 
+                label="Click Me" 
+                onclick={handleClick} 
+                class="btn">
+            </lightning-button>
+
+            <!-- CHANGE EVENT on lightning-input -->
+            <lightning-input 
+                label="Enter Text" 
+                onchange={handleChange} 
+                class="input">
+            </lightning-input>
+
+            <!-- OUTPUT -->
+            
+            <p class="output" style="padding: 20px;color:rgb(87, 42, 191);"><b>Click Message: {clickMessage}</b></p>
+            <p class="output" style="padding: 20px;color:rgb(87, 42, 191);"><b>Input Message: {inputMessage}</b></p>
+
+        </div>
+    </lightning-card>
+</template>

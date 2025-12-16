@@ -1,0 +1,38 @@
+<template>
+    <lightning-card title="Event Handling Demo (Standard, Custom, Platform)">
+        <div class="container">
+
+            <!-- ============= STANDARD EVENT ================= -->
+            <h2>1. Standard HTML Events</h2>
+
+            <button onclick={handleClick} class="btn">Click Me</button>
+
+            <div class="dbl-box" ondblclick={handleDoubleClick}>
+                Double-Click This Box
+            </div>
+
+            <p class="output">{standardMessage}</p>
+
+
+            <!-- ============= CUSTOM EVENT =================== -->
+            <h2>2. Custom Event Example</h2>
+
+            <button onclick={sendCustomEvent} class="btn-green">
+                Send Custom Event
+            </button>
+
+            <p class="output">{customMessage}</p>
+
+
+            <!-- ============= PLATFORM EVENT ================= -->
+            <h2>3. Platform Event Example</h2>
+
+            <button onclick={subscribePlatformEvent} class="btn-orange">
+                Subscribe to Platform Event
+            </button>
+
+            <p class="output">{platformMessage}</p>
+
+        </div>
+    </lightning-card>
+</template>

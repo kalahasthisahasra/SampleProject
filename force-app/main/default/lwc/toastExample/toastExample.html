@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Toast Variants Demo">
+        <div style="padding: 1rem; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+
+            <!-- Success Toast -->
+            <lightning-button 
+                label="Show Success" 
+                onclick={showSuccessToast} 
+                style="background-color:#28a745; color:white; border-radius:5px; padding:10px 20px; font-weight:bold;">
+            </lightning-button>
+
+            <!-- Warning Toast -->
+            <lightning-button 
+                label="Show Warning" 
+                onclick={showWarningToast} 
+                style="background-color:#ffc107; color:black; border-radius:5px; padding:10px 20px; font-weight:bold;">
+            </lightning-button>
+
+            <!-- Error Toast -->
+            <lightning-button 
+                label="Show Error" 
+                onclick={showErrorToast} 
+                style="background-color:#dc3545; color:white; border-radius:5px; padding:10px 20px; font-weight:bold;">
+            </lightning-button>
+
+        </div>
+    </lightning-card>
+</template>

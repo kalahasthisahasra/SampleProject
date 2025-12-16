@@ -1,0 +1,11 @@
+<template>
+    <div class="bodystyle" style="height:70vh">
+        <c-hr-home-comp lwc:if={SHOW_HOME}></c-hr-home-comp>
+        <c-hr-company-ratings-comp lwc:elseif={SHOW_RATINGS}></c-hr-company-ratings-comp>
+        <c-hr-employee-home lwc:elseif={SHOW_EMPLOYEES}></c-hr-employee-home>
+        <div lwc:else>
+            <c-hr-complaint-home></c-hr-complaint-home>
+        </div>
+        
+    </div>
+</template>

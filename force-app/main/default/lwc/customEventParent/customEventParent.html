@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Custom Event Demo (Parent)">
+        <div style="padding: 1rem;">
+            <p style="margin-bottom: 1rem;
+                      padding: 10px;
+                      background: #eef6ff;
+                      border-left: 4px solid #0070d2;">
+                Message from Child: {message}
+            </p>
+
+            <c-custom-event-child
+                onmessageevent={handleMessage}>
+            </c-custom-event-child>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Employee Details">
+        <div style="padding: 20px;">
+            Employee Number: {empNumber}<br/>
+            Employee Name: {empName}<br/>
+            Employee Salary:{empSalary}<br/>
+            Employee Designation:{empDesignation}<br/>
+            Employee Join Date:{empJoinDate}
+        </div>
+        <div slot="actions">
+            <div style="padding: 10px;background-color:red;" lwc:if={lowerCharge}>
+                low chargability resource
+            </div>
+            <div style="padding: 10px;background-color:yellow;" lwc:elseif={mediumCharge}>
+                Medium chargability resource
+            </div>
+            <div style="padding: 10px;background-color: green;" lwc:else>
+                High chargability resource
+            </div>
+        </div>
+    </lightning-card>
+</template>

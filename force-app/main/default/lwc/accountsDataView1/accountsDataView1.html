@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Accounts">
+        <div slot="actions">
+            <lightning-input label="Account Type" lwc:ref="AT" value="Customer - Channel"></lightning-input>
+            <lightning-button label="Display" onclick={showAcc}></lightning-button>
+        </div>
+        <div style="padding: 10px;">
+            <table class="slds-table slds-table_bordered">
+                <tbody>
+                    <template for:each={accountsList} for:item="acc">
+                        <tr key={acc.Id}>
+                            <td>{acc.Name}</td>
+                            <td>{acc.Type}</td>
+                            <td>{acc.Phone}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

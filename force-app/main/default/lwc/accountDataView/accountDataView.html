@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Accounts" icon-name="standard:account">
+        <div slot="actions">
+            <lightning-button label="Display" onclick={handleClick}></lightning-button>
+        </div>
+        <div style="padding:10px">
+            <table class="slds-table slds-table_bordered">
+                <tbody>
+                    <template for:each={accountsList} for:item="acc">
+                        <tr key={acc.Id}>
+                            <td>{acc.Name}</td>
+                            <td>{acc.Type}</td>
+                            <td>{acc.Phone}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

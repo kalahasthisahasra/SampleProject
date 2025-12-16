@@ -1,0 +1,15 @@
+<template>
+    <div style="padding: 30px;height:50vh;text-align:center">
+        <lightning-button label="Record Employee Grievence" variant="destructive" onclick={show}></lightning-button>
+        <c-hr-complaint-form oncomplaint={handleComplaint} onclosebox={handleCloseBox} lwc:if={cmpForm}></c-hr-complaint-form>
+        <br/>
+        <br/>
+        <br/>
+        <div lwc:if={compRegistered} style="padding: 10px;background-color:rgb(161, 12, 242);color:rgb(254, 201, 158);" class="slds-align_absolute-center">
+            <strong>
+                {compMsg}
+            </strong>
+        </div>
+
+    </div>
+</template>

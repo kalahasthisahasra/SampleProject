@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Contact Form" icon-name="standard:contact">
+        <div style="padding:20px;">
+            <lightning-record-form object-api-name="Contact" fields={conFields} columns="2" onsuccess={handleSuccess}></lightning-record-form>
+        </div>
+    <!--
+        <div style="padding:20px;">
+            <lightning-record-form object-api-name="Contact" fields={conFields} columns="1" onsuccess={handleSuccess}></lightning-record-form>
+        </div>
+        <div style="padding:20px;">
+            <lightning-record-form object-api-name="Contact" layout-type="full" columns="2" onsuccess={handleSuccess}></lightning-record-form>
+        </div>  
+        -->
+    </lightning-card>
+</template>

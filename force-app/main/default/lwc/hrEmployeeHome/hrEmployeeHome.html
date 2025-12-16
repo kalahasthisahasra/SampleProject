@@ -1,0 +1,27 @@
+<template>
+<!--
+Lightning web component - BUTTON MENU    
+-->
+    <lightning-card title="Employee Console">
+        <div style="padding: 30px;height:50vh;font-size:20px" class="slds-align_absolute-center" lwc:if={standardHome}>
+            Employee Ratings Home
+        </div>
+        <div style="padding: 20px;height:50vh;font-size:20px" lwc:if={newEmpRating}>
+            <c-hr-employee-form></c-hr-employee-form>
+
+        </div>
+        <div style="padding: 20px;height:50vh;font-size:20px" lwc:if={empDetails}>
+            <c-hr-employee-details></c-hr-employee-details>
+        </div>
+        <div slot="actions">
+            <lightning-button-menu label="actions" icon-name="utility:down" menu-alignment="right">
+
+                <lightning-menu-item label="Add Employee Rating" name="add" onclick={chooseMenu}></lightning-menu-item>
+                <lightning-menu-item label="Display Employee Rating" name="display" onclick={chooseMenu}></lightning-menu-item>
+                <lightning-menu-divider></lightning-menu-divider>
+                <lightning-menu-item label="Close" name="display" onclick={chooseMenu}></lightning-menu-item>
+
+            </lightning-button-menu>
+        </div>
+    </lightning-card>
+</template>
